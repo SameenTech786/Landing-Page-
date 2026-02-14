@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./base.css"> 
+  <link rel="stylesheet" href="./components.css"> 
+  <link rel="stylesheet" href="./layout.css"> 
+  <link rel="stylesheet" href="./responsive.css">  
+  <link rel="stylesheet" href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />             
+  <title>
+    TaskFlow Landing Page</title>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav">
+      <!-- <img src="./logo.jpg"> -->
+      <h1 class="logo">TaskFlow</h1>
+      <div class="nav-opt" class="navbar navbar-expand-lg navbar-light bg-dark">
+      <nav id="nav-menu">   
+        <!-- <div class="collapse navbar-collapse" id="navbarNav navi">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="#">Features</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Pricing</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">FAQ</a>
+          </li>
+        </ul>
+      </div> -->
+
+        
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <button class="btn-primary"><b>Start Free Trial</b></button>
+      </nav>
+      <!-- <button id="menu-toggle">☰</button> -->
+    </div>
+     <div class="menu-toggle" id="menuToggle">
+      ☰
+    </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="herobtn">
+        <h2>Manage Tasks. Save Time. Get More Done.</h2>
+        <p>TaskFlow helps teams organize work, track progress, and hit deadlines — all in one place.</p>
+          <br>
+      <br>
+        <button class="btn-primary">Start Free Trial</button>
+        <button class="btn-secondary">View Demo</button>
+      </div>
+      <div class="hero-image">
+        <img src="./hero-two.jpg">
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="section">
+    <div class="container grid">
+      <div class="card">
+        <img src="./task-img.jpg">
+        <br>
+        <h3>Task Management</h3>
+        <p>Create and assign tasks easily.</p>
+      </div>
+      <div class="card">
+        <img src="./team-img.jpg"><br>
+        <h3>Team Collaboration</h3>
+        <p>Work together in real time.</p>
+      </div>
+      <div class="card">
+        <img src="./progress-img.jpg"><br>
+        <h3>Progress Tracking</h3>
+        <p>Visualize project status updates.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="section">
+    <div class="container grid">
+      <div class="price-card">  
+        <h3>Free</h3>
+        <p>$0 / month</p>
+        <ul>
+          <li>Basic Features</li>
+          <li>1 Project</li>
+          <li>Limited Users</li>
+        </ul>
+        <button class="btn-secondary">Get Started</button>
+      </div>
+      <div class="price-card highlight">
+        <h3>Pro</h3>
+        <p>$12 / month</p>
+        <ul>
+          <li>Unlimited Projects</li>
+          <li>Team Collaboration</li>
+          <li>Priority Support</li>
+        </ul>
+        <button class="btn-primary">Start Trial</button>
+      </div>
+      <div class="price-card">
+        <h3>Enterprise</h3>
+        <p>Custom</p>
+        <ul>
+          <li>Advanced security</li>
+          <li>Team Collaboration</li>
+          <li>Dedicated support</li>
+        </ul>
+        <button class="btn-secondary">Contact Us</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials section">
+  <div class="container">
+    <h2 class="section-title">What Our Users Say</h2>
+
+    <div class="testimonial-wrapper">
+      <button class="arrow" id="prevBtn">‹</button>
+
+      <div class="testimonial-card">
+        <p id="testimonial-text">
+          “TaskFlow completely transformed how our team works.”
+        </p>
+
+        <div class="user">
+          <i class="fa-solid fa-user" style="font-size: 24px;"></i>
+          <div>
+            <h4 id="testimonial-name">Sarah Johnson</h4>
+            <span id="testimonial-role">Product Manager</span>
+          </div>
+        </div>
+      </div>
+
+      <button class="arrow" id="nextBtn">›</button>
+    </div>
+  </div>
+</section>
+
+
+  <!-- FAQ -->
+  <section id="faq" class="faq section">
+  <div class="container">
+    <h2 class="section-title">Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        Is there a free trial?
+        <span class="icon">+</span>
+      </button>
+      <div class="faq-answer">
+        Yes, you can try TaskFlow for free without a credit card.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        Can I cancel anytime?
+        <span class="icon">+</span>
+      </button>
+      <div class="faq-answer">
+        Absolutely. You can cancel your subscription at any time.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        Is my data secure?
+        <span class="icon">+</span>
+      </button>
+      <div class="faq-answer">
+        We use industry-standard encryption to keep your data safe.
+      </div>
+    </div>
+
+  </div>
+</section>
+<section class="final-cta">
+  <div class="container cta-content">
+    <h2>Ready to Boost Your Productivity?</h2>
+    <p>Start using TaskFlow today and organize your work smarter.</p>
+
+    <div class="cta-buttons">
+      <button id="ctaPrimary" class="btn-primary">
+        Start Free Trial
+      </button>
+      <button id="ctaSecondary" class="btn-secondary">
+        View Demo
+      </button>
+    </div>
+
+    <small>No credit card required.</small>
+  </div>
+</section>
+
+
+
+  <!-- Footer -->
+  <footer class="footer">
+  <div class="container footer-grid">
+
+    <!-- Brand -->
+    <div class="footer-brand">
+      <h3>TaskFlow</h3>
+      <p>Organize your work. Boost productivity.</p>
+    </div>
+
+    <!-- Links -->
+    <div class="footer-links">
+      <h4>Product</h4>
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </div>
+
+    <div class="footer-links">
+      <h4>Company</h4>
+      <a href="#">About</a>
+      <a href="#">Careers</a>
+      <a href="#">Contact</a>
+    </div>
+
+    <div class="footer-links">
+      <h4>Legal</h4>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© <span id="year"></span> TaskFlow. All rights reserved.</p>
+  </div>
+</footer>
+
+
+  <script src="./script.js"></script>
+  <script src="./menu.js"></script>
+  <script src="faq.js"></script>
+  <script src="./testimonial.js"></script>
+
+  
+</body>
+</html>

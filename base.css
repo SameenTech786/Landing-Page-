@@ -1,0 +1,23 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #112d6d;
+  --dark: #111827;
+  --light: #F8FAFC;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: var(--dark);
+  background: var(--light);
+}
+
+.container {
+  width: 80%;
+  max-width: 1100px;
+  margin: auto;
+}
